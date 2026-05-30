@@ -24,8 +24,9 @@ export function getAppEnv(): AppEnv {
 
 export function assertProductionConfig() {
   if (getAppEnv() !== "production") return
+  if (getDataMode() === "demo") return
   if (getDataMode() !== "supabase" || !hasSupabaseConfig()) {
-    throw new Error("Production requires NEXT_PUBLIC_DATA_MODE=supabase and valid Supabase credentials.")
+    throw new Error("Production requires NEXT_PUBLIC_DATA_MODE=supabase (or =demo) and valid Supabase credentials.")
   }
 }
 

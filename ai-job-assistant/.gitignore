@@ -29,3 +29,9 @@ next-env.d.ts
 *.sw?
 
 .env
+
+# Cloudflare
+/.open-next/
+/.wrangler/
+/.pages-deploy/
+*.tsbuildinfo
