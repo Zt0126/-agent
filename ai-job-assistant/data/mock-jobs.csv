@@ -1,0 +1,15 @@
+title,company,city,salary,education,experience,source,sourceUrl,rawText,keywords,matchScore
+AI Product Assistant,Galaxy Intelligence,Shanghai,10k-15k,Bachelor,Internship or campus project,mock,https://example.com/jobs/ai-product-assistant,"Title: AI Product Assistant
+Company: Galaxy Intelligence
+City: Shanghai
+Salary: 10k-15k
+Education: Bachelor
+Experience: Internship or campus project
+Description: Assist product managers with AIGC requirements, PRD drafts, user feedback, and data analysis.",AIGC Product Data Analysis,72
+Frontend Intern,Open Demo Studio,Remote,8k-12k,Bachelor,0-1 years,mock,https://example.com/jobs/frontend-intern,"Title: Frontend Intern
+Company: Open Demo Studio
+City: Remote
+Salary: 8k-12k
+Education: Bachelor
+Experience: 0-1 years
+Description: Build React dashboards, improve UI components, and work with JavaScript and SQL-backed APIs.",React JavaScript SQL,68

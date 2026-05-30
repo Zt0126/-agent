@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(pnpm *)",
+      "Bash(npx *)",
+      "Read(//c/Program Files/nodejs/**)",
+      "Read(//c/Users/27479/AppData/Local/**)"
+    ]
+  },
+  "hooks": {
+    "PreCommit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"E:/下载/New project 4/ai-job-assistant\" && pnpm typecheck && pnpm build; echo \"HOOK_EXIT:$?\""
+          }
+        ]
+      }
+    ]
+  },
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase"],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}",
+        "SUPABASE_PROJECT_REF": "${NEXT_PUBLIC_SUPABASE_ID}"
+      }
+    }
+  }
+}

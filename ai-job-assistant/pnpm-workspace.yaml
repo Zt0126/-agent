@@ -1,0 +1,4 @@
+allowBuilds:
+  core-js: true
+  sharp: true
+  sqlite3: set this to true or false
